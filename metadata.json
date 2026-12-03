@@ -1,0 +1,6 @@
+{
+  "name": "VyapaarOS",
+  "description": "All-in-one AI-powered business operating system for Indian jewellery, clothing, electronics, grocery, retail, wholesale, and manufacturing businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
